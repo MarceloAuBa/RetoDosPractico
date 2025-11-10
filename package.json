@@ -1,0 +1,19 @@
+{
+  "name": "selenium-grid-demo",
+  "version": "1.0.0",
+  "description": "Selenium Grid con Docker para Chrome",
+  "scripts": {
+    "test": "npx mocha tests/**/*.js --timeout 40000",
+    "test:chrome": "npx mocha tests/**/*.js --grep \"chrome\" --timeout 40000",
+    "test:parallel": "npx mocha tests/**/*.js --parallel --timeout 40000",
+    "start:grid": "docker-compose up -d",
+    "stop:grid": "docker-compose down",
+    "test:with-grid": "node run-tests.js"
+  },
+  "dependencies": {
+    "selenium-webdriver": "^4.15.0",
+    "chai": "^4.3.10",
+    "mocha": "^10.2.0"
+  }
+}
+
